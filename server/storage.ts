@@ -33,36 +33,69 @@ export class MemStorage implements IStorage {
     const sampleJobs = [
       {
         title: "Senior Frontend Developer",
-        company: "TechCorp Inc.",
-        location: "San Francisco, CA",
+        company: "TechNova Solutions",
+        location: "Bangalore, Karnataka",
         type: "full-time",
-        salary: "$120k - $150k",
+        salary: "₹15,00,000 - ₹25,00,000",
         experience: "senior",
-        description: "We're looking for an experienced Frontend Developer to join our growing team. You'll work with React, TypeScript, and modern web technologies to build amazing user experiences.",
-        requirements: "5+ years of experience with React.js and TypeScript\nStrong understanding of modern CSS and responsive design\nExperience with state management (Redux, Context API)\nKnowledge of testing frameworks (Jest, React Testing Library)\nBachelor's degree in Computer Science or related field",
-        skills: "React, TypeScript, Node.js"
+        description: "Join India's leading tech company as a Senior Frontend Developer. Work with cutting-edge React, TypeScript, and modern web technologies to build world-class user experiences for millions of users.",
+        requirements: "5+ years of experience with React.js and TypeScript\nStrong understanding of modern CSS and responsive design\nExperience with state management (Redux, Zustand)\nKnowledge of testing frameworks (Jest, React Testing Library)\nBachelor's degree in Computer Science or related field",
+        skills: "React, TypeScript, Next.js"
       },
       {
         title: "UX/UI Designer",
-        company: "DesignStudio Pro",
-        location: "New York, NY",
+        company: "Design Craft India",
+        location: "Mumbai, Maharashtra",
         type: "full-time",
-        salary: "$85k - $110k",
+        salary: "₹8,00,000 - ₹15,00,000",
         experience: "mid",
-        description: "Join our creative team as a UX/UI Designer. You'll design intuitive interfaces and create exceptional user experiences for web and mobile applications.",
+        description: "Shape the future of digital experiences as a UX/UI Designer. Create intuitive interfaces and exceptional user experiences for web and mobile applications used by millions across India.",
         requirements: "3+ years of UX/UI design experience\nProficiency in Figma, Adobe XD, and Sketch\nStrong portfolio demonstrating design thinking\nExperience with user research and testing\nKnowledge of HTML/CSS basics",
         skills: "Figma, Adobe XD, Prototyping"
       },
       {
         title: "Full Stack Engineer",
-        company: "StartupHub",
-        location: "Remote",
+        company: "InnovateTech Hub",
+        location: "Hyderabad, Telangana",
         type: "full-time",
-        salary: "$90k - $130k",
+        salary: "₹12,00,000 - ₹20,00,000",
         experience: "mid",
-        description: "Remote opportunity for a Full Stack Engineer to work on cutting-edge projects using modern technologies. Great benefits and flexible working hours.",
-        requirements: "4+ years of full-stack development experience\nProficiency in React and Node.js\nDatabase design experience (MongoDB, PostgreSQL)\nExperience with cloud platforms (AWS, Google Cloud)\nStrong problem-solving skills",
+        description: "Exciting opportunity for a Full Stack Engineer to work on revolutionary projects using modern technologies. Join our dynamic team with excellent benefits and flexible working hours.",
+        requirements: "4+ years of full-stack development experience\nProficiency in React and Node.js\nDatabase design experience (MongoDB, PostgreSQL)\nExperience with cloud platforms (AWS, Azure)\nStrong problem-solving skills",
         skills: "React, Node.js, MongoDB, AWS"
+      },
+      {
+        title: "DevOps Engineer",
+        company: "CloudTech Systems",
+        location: "Pune, Maharashtra",
+        type: "full-time",
+        salary: "₹10,00,000 - ₹18,00,000",
+        experience: "mid",
+        description: "Lead cloud infrastructure and DevOps initiatives at a rapidly growing tech company. Work with containerization, CI/CD pipelines, and modern cloud technologies.",
+        requirements: "3+ years of DevOps experience\nExperience with Docker, Kubernetes\nKnowledge of AWS/Azure cloud platforms\nCI/CD pipeline setup and management\nStrong scripting skills (Python, Bash)",
+        skills: "Docker, Kubernetes, AWS, Jenkins"
+      },
+      {
+        title: "Data Scientist",
+        company: "AI Solutions India",
+        location: "Chennai, Tamil Nadu",
+        type: "full-time",
+        salary: "₹12,00,000 - ₹22,00,000",
+        experience: "senior",
+        description: "Join our AI team as a Data Scientist to work on machine learning models and data analytics solutions that impact millions of users across India and globally.",
+        requirements: "4+ years of data science experience\nProficiency in Python, R, SQL\nExperience with ML frameworks (TensorFlow, PyTorch)\nStrong statistical analysis skills\nMaster's degree in Data Science or related field",
+        skills: "Python, Machine Learning, TensorFlow"
+      },
+      {
+        title: "Mobile App Developer",
+        company: "MobileFirst Tech",
+        location: "Gurgaon, Haryana",
+        type: "full-time",
+        salary: "₹8,00,000 - ₹16,00,000",
+        experience: "mid",
+        description: "Build amazing mobile experiences for Android and iOS platforms. Work with Flutter/React Native to create cross-platform applications used by millions.",
+        requirements: "3+ years of mobile development experience\nProficiency in Flutter or React Native\nExperience with native Android/iOS development\nKnowledge of mobile UI/UX best practices\nPublished apps on Play Store/App Store",
+        skills: "Flutter, React Native, Android, iOS"
       }
     ];
 

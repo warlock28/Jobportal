@@ -24,9 +24,9 @@ export default function JobFilters({ filters, onFiltersChange }: JobFiltersProps
   };
 
   return (
-    <Card className="sticky top-24">
+    <Card className="sticky top-24 border-0 bg-white/80 backdrop-blur-sm shadow-xl">
       <CardContent className="p-6">
-        <h3 className="text-lg font-semibold text-slate-800 mb-4">Filter Jobs</h3>
+        <h3 className="text-xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-6">🔍 Filter Jobs</h3>
         
         <div className="space-y-6">
           <div>
@@ -95,11 +95,12 @@ export default function JobFilters({ filters, onFiltersChange }: JobFiltersProps
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">Any salary</SelectItem>
-                <SelectItem value="30k-50k">$30k - $50k</SelectItem>
-                <SelectItem value="50k-75k">$50k - $75k</SelectItem>
-                <SelectItem value="75k-100k">$75k - $100k</SelectItem>
-                <SelectItem value="100k-150k">$100k - $150k</SelectItem>
-                <SelectItem value="150k+">$150k+</SelectItem>
+                <SelectItem value="3-5">₹3,00,000 - ₹5,00,000</SelectItem>
+                <SelectItem value="5-8">₹5,00,000 - ₹8,00,000</SelectItem>
+                <SelectItem value="8-12">₹8,00,000 - ₹12,00,000</SelectItem>
+                <SelectItem value="12-18">₹12,00,000 - ₹18,00,000</SelectItem>
+                <SelectItem value="18-25">₹18,00,000 - ₹25,00,000</SelectItem>
+                <SelectItem value="25+">₹25,00,000+</SelectItem>
               </SelectContent>
             </Select>
           </div>
